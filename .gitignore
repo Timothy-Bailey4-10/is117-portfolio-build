@@ -1,3 +1,6 @@
 resume/private/
 __pycache__/
 PLAN-todo.md
+node_modules/
+dist/
+public/resume.pdf

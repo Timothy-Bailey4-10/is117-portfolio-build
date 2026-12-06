@@ -1,0 +1,22 @@
+{
+  "name": "is117-portfolio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "copy-resume": "node -e \"require('fs').copyFileSync('resume/Timothy-Bailey-Resume.pdf','public/resume.pdf')\"",
+    "dev": "npm run copy-resume && vite",
+    "build": "npm run copy-resume && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/fira-mono": "^5.3.1",
+    "@fontsource/fira-sans": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.1"
+  }
+}

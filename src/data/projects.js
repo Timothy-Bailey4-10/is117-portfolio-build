@@ -1,0 +1,231 @@
+// One place for every project. The cards, the index and the articles all read
+// from this list, so the view follows the data (see PLAN.md, section 2).
+// Rule: only real links and claims that the linked repo backs up.
+
+import tshirtShot from "../assets/shots/tshirt.jpg";
+import careerShot from "../assets/shots/career.jpg";
+import businessShot from "../assets/shots/business.jpg";
+
+const GH = "https://github.com/Timothy-Bailey4-10";
+
+export const projects = [
+  {
+    slug: "jersey-givers",
+    title: "Jersey Givers",
+    tagline: "T-shirt storefront and live style guide",
+    badge: "Course project · Individual",
+    status: "live",
+    date: "Fall 2026",
+    stack: ["html", "css", "javascript", "playwright", "axe"],
+    skills: ["Discover", "Build", "Measure"],
+    image: tshirtShot,
+    imageAlt:
+      "Jersey Givers storefront: the headline 'Pull it on, join the cause.' next to a white T-shirt, size buttons S to XL and an Add to demo bag button",
+    audience: "New Jersey college students who volunteer in their city",
+    summary:
+      "A branded storefront and live style guide for a fictional volunteer T-shirt brand, built with an AI collaborator one decision at a time.",
+    demoUrl: "https://timothy-bailey4-10.github.io/is117-t-shirt-assignment/",
+    repoUrl: `${GH}/is117-t-shirt-assignment`,
+    checksUrl: `${GH}/is117-t-shirt-assignment/blob/main/SPEC.md#evidence`,
+    checksLabel: "Check results (SPEC.md)",
+    thirtySeconds: {
+      who: "Students who volunteer in New Jersey and want to show they're part of a crew without bragging.",
+      built:
+        "The brand (name, promise, voice), an original SVG logo, a storefront with a size picker and a demo bag, and a style guide that shares the same CSS.",
+      checked:
+        "npm run check passed on 2026-11-03: format, lint, 7 server tests and 10 Chromium tests, including axe accessibility scans on 3 pages. I also checked it with a keyboard and at phone width.",
+    },
+    contribution: {
+      mine: [
+        "Chose the audience, the name Jersey Givers, the promise and the three voice traits (impactful, local, connecting).",
+        "Compared a modernist and a postmodernist hero, then picked and adjusted the postmodern one.",
+        "Directed the logo (New Jersey outline, tilted yellow bar) and kept it after a review at small sizes.",
+        "Reviewed the page myself in the browser, by keyboard and at phone width, and asked for the hero sentence to be rewritten.",
+      ],
+      team: null,
+      ai: "An AI coach drafted options, code and tests. I made each decision, and my reasons are recorded in SPEC.md and LEARNING.md.",
+    },
+    sections: [
+      {
+        heading: "The problem",
+        body: [
+          "The same white T-shirt can mean very different things. The task was to give it a brand for one specific audience and make that brand show up in a real website and a live style guide.",
+          "I picked college students who already volunteer in their city. Their worry: they don't want the shirt to look like bragging about helping.",
+        ],
+      },
+      {
+        heading: "What I built",
+        body: [
+          "A postmodern storefront with a tilted logo, bold dots and a headline that says what the shirt is for: “Pull it on, join the cause.”",
+          "Two honest persuasion ideas: a “From Jersey, for Jersey” band (unity), and a free “First shift? Do this.” tip card (reciprocity). There are no fake reviews, no fake scarcity and no invented numbers. The price is labeled as a fictional demo price.",
+        ],
+      },
+      {
+        heading: "What I'd try next",
+        body: [
+          "Add a short brand story or a fit guide, but only with facts I can back up. A real checkout would be a separate project.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "ai-career-research",
+    title: "AI Career Research",
+    tagline: "Field guide to the Forward Deployed Engineer role",
+    badge: "Course project · Individual",
+    status: "live",
+    date: "Nov 2026",
+    stack: ["vitepress", "markdown", "python", "github actions"],
+    skills: ["Discover", "Deploy", "Present"],
+    image: careerShot,
+    imageAlt:
+      "AI Career Research home page: a violet-to-teal title above the headline 'Forward Deployed Engineer & the AI jobs around it' and four role cards",
+    audience: "Students deciding whether to aim for AI engineering jobs",
+    summary:
+      "A six-section guide to the Forward Deployed Engineer role and the AI jobs around it. Each fact on the FDE pages links to the exact sentence in its source.",
+    demoUrl: "https://timothy-bailey4-10.github.io/is117-ai-career-research/",
+    repoUrl: `${GH}/is117-ai-career-research`,
+    checksUrl: "https://timothy-bailey4-10.github.io/is117-ai-career-research/sources",
+    checksLabel: "Sources page",
+    thirtySeconds: {
+      who: "Students, me first, who want to know what AI jobs really ask for and how to get there.",
+      built:
+        "A VitePress site with pages on the FDE role, similar roles, skills, the job search and a student roadmap. GitHub Actions deploys it on every push.",
+      checked:
+        "Each figure on the main role pages links to the sentence it came from, and every source is listed on the Sources page.",
+    },
+    contribution: {
+      mine: [
+        "Chose the FDE role as my target and decided what the guide should cover.",
+        "Published it with a link from each figure on the role pages to its source sentence.",
+        "Wrote a four-stage student roadmap. This portfolio follows its Stage 4: internships.",
+      ],
+      team: null,
+      ai: "AI helped draft pages and build the citation script. The sources and quotes are listed so anyone can check them.",
+    },
+    sections: [
+      {
+        heading: "The problem",
+        body: [
+          "AI job titles are new and fuzzy. Postings for “Forward Deployed Engineer”, “AI Engineer” and “Solutions Engineer” overlap, and most ask for 2+ years of experience.",
+        ],
+      },
+      {
+        heading: "What I built",
+        body: [
+          "A short field guide: what the work is, who's hiring, which skills postings ask for, and a roadmap from foundations to internships. It's where my goal of an AI engineer internship comes from.",
+        ],
+      },
+      {
+        heading: "What I'd try next",
+        body: ["Re-check the postings each semester, because this field changes fast."],
+      },
+    ],
+  },
+  {
+    slug: "solo-software-research",
+    title: "Solo Software Research",
+    tagline: "Group research site on one-person software businesses",
+    badge: "Course project · Group of 2",
+    status: "live",
+    date: "Nov 2026 – now",
+    stack: ["html", "css", "javascript", "github pages"],
+    skills: ["Discover", "Build", "Present"],
+    image: businessShot,
+    imageAlt:
+      "Solo Software Research home page: the title 'Research: one-person software businesses', a version 0.1 status box and the research question",
+    audience: "College students and new developers who want to start a small software business",
+    summary:
+      "The research stage of a group project: an 11-page site that compares competitors, simulated personas and sources, with labels on every claim.",
+    demoUrl: "https://timothy-bailey4-10.github.io/is-117-business-research/",
+    repoUrl: `${GH}/is-117-business-research`,
+    checksUrl: "https://timothy-bailey4-10.github.io/is-117-business-research/review-log.html",
+    checksLabel: "Review log",
+    thirtySeconds: {
+      who: "College students and new developers who want to start a small, one-person software business.",
+      built:
+        "The team's 11-page research site, plus the competitor captures for Starter Story and MicroConf.",
+      checked:
+        "Every claim is labeled Evidence, Analysis, Assumption, Simulated or Planned, and peer reviews go through GitHub issues. In progress.",
+    },
+    contribution: {
+      mine: [
+        "Built the 11-page research site (see the commit history).",
+        "Chose and captured competitors: Starter Story and MicroConf.",
+        "Opened the team's first peer-review issue (#1) for my teammate.",
+      ],
+      team: {
+        name: "Cs",
+        handle: "cs0759",
+        work: "Teammate. Their contribution is still being recorded on the site's Team page.",
+      },
+      ai: "AI helped capture and summarize competitors. The site's AI use page says what it did.",
+    },
+    sections: [
+      {
+        heading: "The problem",
+        body: [
+          "Research question: what makes small software businesses run by one person profitable, and what do college students and new developers need to start one?",
+        ],
+      },
+      {
+        heading: "What I built",
+        body: [
+          "A plain HTML/CSS site with 11 pages: competitors, positions, personas, audience, findings, sources, a review log, team contributions, AI use and change notes. Anything not yet checked is marked [VERIFY] or [TODO] instead of passed off as fact.",
+        ],
+      },
+      {
+        heading: "What I'd try next",
+        body: ["Finish the Indie Hackers analysis and fill in the team contributions with my teammate."],
+      },
+    ],
+  },
+  {
+    slug: "portfolio",
+    title: "This portfolio",
+    tagline: "Vite + React site you're looking at",
+    badge: "Course project · Individual",
+    status: "progress",
+    date: "Dec 2026",
+    stack: ["react", "vite", "github actions"],
+    skills: ["Build", "Deploy", "Measure"],
+    image: null,
+    imageAlt: "",
+    audience: "Engineering leads screening internship candidates for AI teams",
+    summary:
+      "My course projects, what I did in each and the proof behind them, built from a written plan with checks a classmate can run.",
+    demoUrl: null,
+    repoUrl: `${GH}/is117-portfolio-build`,
+    checksUrl: `${GH}/is117-portfolio-build/blob/main/PLAN.md#user-stories-essential-features-and-checks`,
+    checksLabel: "Planned checks (PLAN.md)",
+    thirtySeconds: {
+      who: "Engineering leads who skim portfolios on a phone and need to find real proof fast.",
+      built:
+        "A React site where one projects data file drives the index, the cards and these articles.",
+      checked: "Five user-story checks (S1–S5) are written and Planned. The results will go in PLAN.md.",
+    },
+    contribution: {
+      mine: [
+        "Wrote the plan: reader, layout comparison, user stories and checks.",
+        "Chose the dark layout, the Fira fonts, the teal accent and the profile panel.",
+        "Decided to take contact through GitHub issues so no email or phone number is public.",
+      ],
+      team: null,
+      ai: "Claude Code drafted the plan and the code from my decisions. Its role is listed in PLAN.md.",
+    },
+    sections: [
+      {
+        heading: "The idea",
+        body: [
+          "React's big idea is that the view is a function of state. Here, a project's status (“live” or “in progress”) decides whether its card shows a demo link, so a dead link can't slip into one card.",
+        ],
+      },
+      {
+        heading: "What I'd try next",
+        body: ["Run the S1–S5 checks with a classmate and fix whatever they get stuck on."],
+      },
+    ],
+  },
+];
+
+export const findProject = (slug) => projects.find((p) => p.slug === slug);
