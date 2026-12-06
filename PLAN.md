@@ -16,7 +16,7 @@ Career exploration already counts as my Research. I'm reusing its reader, goals 
 | Target role: **Forward Deployed Engineer (FDE)**. Next opportunity: **software engineering internship on a team that uses AI** ([roadmap, Stage 4](https://timothy-bailey4-10.github.io/is117-ai-career-research/roadmap)) | The intro names this goal as a *goal*, not a job I hold |
 | FDE postings ask for production coding, stakeholder communication, customer discovery and integrations ([skills page](https://timothy-bailey4-10.github.io/is117-ai-career-research/skills)) | Each case study shows: who it was for (discovery), what I built (coding), and how I checked it |
 | "Most AI postings target 2+ years of experience. A student's job is to build proof" ([roadmap](https://timothy-bailey4-10.github.io/is117-ai-career-research/roadmap)) | Proof (live demo, repo, checks) sits one click from every project |
-| Career site brand: violet `#6d4aff` → teal `#18b4c9` gradient, Inter font, "every number is linked" | I carry the same look and the same honesty rule into the portfolio |
+| Career site brand: violet `#6d4aff` → teal `#18b4c9` gradient, Inter font, "every number is linked" | I carry the honesty rule into the portfolio. The look changes to a dark Fira Sans/Mono style (see Brand), and the accent colour may keep the violet/teal link |
 
 ---
 
@@ -40,9 +40,22 @@ Both versions keep the same content: intro line, the same 3 project case studies
 
 #### Specification A — "Projects first"
 - **Approach:** one scrolling home page. The projects come right after a one-line intro.
-- **Sections (in order):** Hero (name, "IS117 student · aiming for AI-team SWE internships / FDE", 2 buttons: *See projects*, *Résumé*) → 3 project cards → short About → Professional materials (GitHub, LinkedIn, Résumé, this site's source) → Contact.
-- **Main action:** tap a project card to open its case-study page. That page has *Live demo*, *Repository* and *My contribution* at the top.
-- **Brand:** violet/teal gradient name like the career site. Cards use the same bordered "role-card" look.
+- **Sections (in order):** Hero (name in a large light-weight font, a small uppercase mono role line "IS117 STUDENT | AIMING FOR AN AI ENGINEER INTERNSHIP", 2 buttons: *See projects*, *Résumé*) beside a **Profile panel** → Projects → short About → Professional materials (GitHub, LinkedIn, Résumé, this site's source) → Contact.
+- **Profile panel (spec-sheet table, mono labels):**
+
+  | Row | Value |
+  |---|---|
+  | Discipline | Business & Information Systems · NJIT, Class of 2028 |
+  | Goal | AI engineer internship → Forward Deployed Engineer |
+  | Building since | 2023 · first HTML/CSS sites |
+  | Currently | Building portfolio |
+  | GitHub · LinkedIn | `[Open ↗]` buttons |
+  | Résumé | `[PDF ↓]` (public copy: no phone, no email) |
+
+  There's no email row. Contact goes through GitHub issues (see F5). Personal rows about music are **on hold** (see "On hold: music").
+- **Projects layout:** on desktop, an **index list** on the left with a large **detail panel** on the right (screenshot, short write-up, mono "Stack" line, badge such as `COURSE PROJECT`). On phones, it switches to **stacked cards**.
+- **Main action:** hover a project card and it lifts with an accent border, and the screenshot zooms slightly. This is turned off for visitors who set their device to reduce motion. Clicking or tapping the card opens that project's **article** (case-study page), which has *Live demo*, *Repository* and *My contribution* at the top.
+- **Look:** **dark only**, a plain dark navy background (no 3D scene), panels with thin borders, Fira Sans + Fira Mono. The style is inspired by the index/detail project layout of [thavlik.dev](https://thavlik.dev/) and remixed, not copied. There is no blog or "latest post" slot.
 
 #### Specification B — "Skills map first"
 - **Approach:** organize by the 5 FDE skills from my research (Discover → Build → Deploy → Measure → Present). Each skill links to the project that proves it.
@@ -63,10 +76,11 @@ Every check is something a classmate can run: an action plus what they should se
 | S2 | As Dana, I want to see what *I* built versus what the team built, so I can judge my real skills. | **F2:** each case study has a "**My contribution**" box near the top. It lists my work, teammates' work (named, with GitHub usernames for the group project) and how AI helped. | The classmate opens the **Group** case study. Without scrolling past the first screen, they correctly name 2 things I built and 1 thing my teammate did. | Planned |
 | S3 | As Dana, I want to open evidence for a project so I can check that the claims are real. | **F3:** an "Evidence" row on each case study: *Live demo*, *Repository*, *Checks* (test results or a review issue). Unfinished items are labeled "In progress", not dead links. | The classmate clicks every link in the Evidence row of each case study. All open to the correct page (no 404). Anything unfinished is visibly labeled. | Planned |
 | S4 | As Dana, I want to open the résumé, GitHub and LinkedIn so I can follow up through my usual tools. | **F4:** a "Professional materials" section, linked in the nav, with GitHub profile, LinkedIn profile, résumé (web + PDF) and "Source code for this site". | Signed out of LinkedIn and GitHub, the classmate opens each of the 4 links. Each opens **my own** profile or file, not an editor, a search result or a draft. The PDF text is selectable and its links work. | Planned |
-| S5 | As Dana, I want to know how to contact Timothy and what opportunity he wants, so I know my next step. | **F5:** an intro line stating study + interest + next opportunity, and a Contact section with a professional email link and LinkedIn. No contact form. | The classmate reads only the first screen and the Contact section. They can say what role I'm looking for and how to reach me, in one sentence each. | Planned |
+| S5 | As Dana, I want to know how to contact Timothy and what opportunity he wants, so I know my next step. | **F5:** an intro line stating study + interest + next opportunity, and a Contact section with a **"Contact me on GitHub"** button that opens a new issue on this repo using the `Contact Timothy` template (`/issues/new?template=contact.md`), plus LinkedIn. No email, no contact form. | The classmate reads only the first screen and the Contact section. They can say what role I'm looking for and how to reach me, in one sentence each. Signed in to GitHub, the Contact button opens the pre-filled issue form, and the form warns that issues are public. | Planned |
 
 - **Priority (build first):** F1 + F3 for the **T-shirt** case study end to end, since it's already live. Then F4, then the Group case study, then F2/F5 polish.
-- **Saved for later (not in v1):** a dark-mode toggle, plus a filter of projects by skill. I'll add these only if the reviews ask for them.
+- **Saved for later (not in v1):** a filter of projects by skill (the site is dark only, with no light-mode toggle). I'll add it only if the reviews ask for it.
+- **On hold: music.** I love music and want it to show up on the site, for example as Profile rows, in the About section, or as small details. It's **on hold** until a separate interview, because doing it well will take time to plan and build. It is not part of v1, and v1 must not depend on it.
 - **Inputs and data:** none from the visitor. All content is static text and links in one `projects` data file.
 - **States:** a project link is either *Live* or *In progress* (labeled, not clickable as a demo). There is a 404 page with a link home.
 - **Limits:** no invented metrics, employers or reviews. "FDE" is a goal, not a title. Course projects are labeled as course projects.
@@ -78,7 +92,7 @@ Every check is something a classmate can run: an action plus what they should se
 | GitHub profile | https://github.com/Timothy-Bailey4-10 | Exists (200 OK, checked 2026-11-21). Build step: add a short bio + portfolio link, and pin the 3 repos |
 | LinkedIn profile | https://www.linkedin.com/in/timothy-bailey-20250a281/ | From my résumé. Check, Planned (S4): opens signed out and shows student status + an IS117 project |
 | Résumé | `/resume/` (web page) + `/resume.pdf` on this site | Updated one-page draft: [resume/Timothy-Bailey-Resume.pdf](resume/Timothy-Bailey-Resume.pdf) (no phone; built by `resume/build_resume.py`). Its portfolio link opens once the site deploys in Build |
-| Contact | `mailto:tsb32@njit.edu` + LinkedIn | From my résumé. Phone number stays **off** the public site and the web résumé |
+| Contact | GitHub issue on this repo ([Contact template](.github/ISSUE_TEMPLATE/contact.md)) + LinkedIn | No email or phone on the public site or public résumé. Trade-off: a visitor needs a GitHub account and the issue is public, so LinkedIn stays as the second route |
 | Repo 1 — T-shirt (individual) | https://github.com/Timothy-Bailey4-10/is117-t-shirt-assignment · live: https://timothy-bailey4-10.github.io/is117-t-shirt-assignment/ | Repo and live site open (200, checked 2026-11-21) |
 | Repo 2 — Group business (shared) | https://github.com/Timothy-Bailey4-10/is-117-business-research · team: Timothy Bailey (@Timothy-Bailey4-10), Cs (@cs0759) | Repo opens. Live: https://timothy-bailey4-10.github.io/is-117-business-research/ (GitHub Pages turned on; 200 OK, checked 2026-11-21) |
 | Repo 3 — Portfolio (this site) | https://github.com/Timothy-Bailey4-10/is117-portfolio-plan · live: https://timothy-bailey4-10.github.io/is117-portfolio-plan/ | Repo created and plan pushed 2026-11-21. Site deploys in Build |
@@ -93,14 +107,28 @@ The current draft has my education (B.S. Business & Information Systems, NJIT, e
   - *Solo Software Research (group) | HTML, CSS | Fall 2026:* name my own pages and contribution, separate from my teammate's.
 - **Fit to one page:** one line currently spills onto page 2. Shorten older high-school projects (combine the three 2023 HTML/CSS sites into one line) before shrinking text.
 - **Tighten claims:** "increasing engagement" (social media) needs a real number or should be cut. Fix the trailing comma and capitalization in the Student Senate bullet.
-- **Web version leaves out my phone number.** The PDF I send in applications can keep it.
+- **The public résumé has no phone number and no email** (`build_resume.py` default; checked 2026-12-06: 1 page, 0 emails/phones, 6 working links). The private application copy can add both (`--phone ... --email`) and stays out of git.
 - **Check, Planned:** the exported PDF opens, its text is selectable, every link works, and it reads on a phone.
 
 ### Brand and honest persuasion (carried forward)
 
 - **Promise:** "A student who builds things for real users and shows his proof."
-- **Character and voice:** Sage + Everyperson. Plain, direct and specific, matching the career site's "short field guide" voice.
-- **Visual:** violet `#6d4aff` (text on white: **5.15:1**, passes AA). Teal `#18b4c9` is decorative only (**2.5:1, fails as text**). Teal text uses `#0e7c8b` (**4.91:1**). Font: Inter. Gradient name in the hero.
+- **Character and voice:** Sage + Creator. The Sage keeps it plain, direct and specific, matching the career site's "short field guide" voice. The Creator shows the making: original work, process notes and what I'd try next, without overclaiming.
+- **Visual:** **dark only**, a dark navy background with bordered panels. Fonts: **Fira Sans** (300 for the big name, 400–600 for text) + **Fira Mono** (labels, badges, Stack lines), both SIL OFL. Accent: **teal**, the same teal as my career site, so the two sites still look related. A cool teal fits the navy without copying the inspiration's orange.
+
+  | Token | Colour | Use | Contrast (calculated 2026-12-06) |
+  |---|---|---|---|
+  | `--bg` | `#0d1520` | page background | — |
+  | `--panel` | `#152030` | panels, cards | — |
+  | `--border` | `#2a3a50` | thin panel borders (decorative) | 1.4:1 vs panel, decorative only |
+  | `--text` | `#e6edf3` | body text, headings | **15.5:1** bg · **13.9:1** panel |
+  | `--muted` | `#9aabbf` | labels, secondary text | **7.8:1** bg · **7.0:1** panel |
+  | `--accent` | `#18b4c9` | links, buttons, active index item, focus ring | **7.3:1** bg · **6.6:1** panel |
+  | `--accent-hover` | `#3fd0e0` | hover / active states | **9.9:1** bg · **8.8:1** panel |
+  | button text | `#0d1520` on `#18b4c9` | primary buttons | **7.3:1** |
+
+  - All text passes WCAG AA, and most passes AAA. The career-site violet `#6d4aff` only reaches **3.6:1** on this background, so it is **not used for text**. It survives only in a thin violet→teal gradient line under my name, which is decorative.
+  - **Check, Planned:** re-measure these ratios in the browser once the CSS exists.
 
 | Principle | Actual page element | How it helps the reader | Evidence or limit |
 |---|---|---|---|
@@ -190,7 +218,7 @@ If I fix the "Live demo vs In progress" rule once, all three cards follow it. Th
 
 - **Hosting:** GitHub Pages from this repo, deployed by a GitHub Actions workflow on push to `main` (same pattern as my career site's `deploy.yml`).
 - **Check, Planned:** `npm run build` makes `dist/index.html`, and `npm run preview` shows the site with working CSS at `/is117-portfolio-plan/`.
-- **Storage:** **none.** No database, no `localStorage`, no cookies, no forms. Contact is a `mailto:` link plus LinkedIn. Nothing to clear.
+- **Storage:** **none.** No database, no `localStorage`, no cookies, no forms. Contact is a GitHub issue plus LinkedIn. Nothing to clear.
 - **Optional research (not needed):** Vercel would also work, but GitHub Pages is required and already familiar.
 
 ## 4. Plan for mobile, accessibility and privacy
@@ -199,8 +227,8 @@ If I fix the "Live demo vs In progress" rule once, all three cards follow it. Th
 - **Contrast:** violet text 5.15:1 (pass). Teal is never used for text. Dark-teal text 4.91:1 (pass).
 - **Images:** project screenshots have alt text that says what the screenshot shows ("Jersey Givers storefront hero with size buttons"), not "screenshot".
 - **One visitor mistake + recovery:** the visitor taps a demo that isn't live yet. The card shows "Demo in progress" instead of a dead link. A mistyped URL lands on a 404 page with "Back to projects".
-- **Permissions:** screenshots are of my own projects. Inter is SIL OFL. The T-shirt logo uses Census map data (public domain), as already recorded in that repo.
-- **Privacy / data minimization:** no phone number or home address. Only my school email (tsb32@njit.edu) and LinkedIn. The site collects nothing. My private career reflection stays in Canvas, not on this public site.
+- **Permissions:** screenshots are of my own projects. Fira Sans and Fira Mono are SIL OFL. The T-shirt logo uses Census map data (public domain), as already recorded in that repo.
+- **Privacy / data minimization:** no phone number, email or home address on the site or the public résumé. Contact is public GitHub issues (the template warns visitors not to post private info) and LinkedIn. The site collects nothing. My private career reflection stays in Canvas, not on this public site.
 
 ## 5. Plan how people will find it and how I'll know it works
 

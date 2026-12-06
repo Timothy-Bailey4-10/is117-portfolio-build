@@ -1,9 +1,9 @@
 """Build Timothy Bailey's one-page résumé PDF.
 
-Public version (no phone, safe to publish on the portfolio):
+Public version (no phone, no email; safe to publish on the portfolio):
     python build_resume.py Timothy-Bailey-Resume.pdf
-Application version (adds phone; keep it out of git):
-    python build_resume.py private/Timothy-Bailey-Resume-apply.pdf --phone "XXX-XXX-XXXX"
+Application version (adds phone and email; keep it out of git):
+    python build_resume.py private/Timothy-Bailey-Resume-apply.pdf --phone "XXX-XXX-XXXX" --email
 
 Needs: pip install reportlab
 """
@@ -64,12 +64,13 @@ def section(title):
             HRFlowable(width="100%", thickness=0.7, color=ACCENT, spaceAfter=2)]
 
 
-def build(out, phone=None):
+def build(out, phone=None, email=False):
     doc = SimpleDocTemplate(out, pagesize=letter, leftMargin=0.5 * inch, rightMargin=0.5 * inch,
                             topMargin=0.45 * inch, bottomMargin=0.4 * inch,
                             title="Timothy Bailey — Résumé", author="Timothy Bailey",
                             subject="Résumé: NJIT Business & Information Systems student")
-    contact = [p for p in [phone, a(f"mailto:{EMAIL}", EMAIL), f"LinkedIn: {a(LINKEDIN)}"] if p]
+    contact = [p for p in [phone, a(f"mailto:{EMAIL}", EMAIL) if email else None,
+                          f"LinkedIn: {a(LINKEDIN)}"] if p]
     s = [Paragraph("Timothy Bailey", name_s),
          Paragraph(" | ".join(contact), contact_s),
          Paragraph(f"Portfolio: {a(PORTFOLIO)} | GitHub: {a(GITHUB)}", contact_s),
@@ -137,5 +138,6 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("out")
     p.add_argument("--phone")
+    p.add_argument("--email", action="store_true", help="include school email (application copy only)")
     args = p.parse_args()
-    build(args.out, args.phone)
+    build(args.out, args.phone, args.email)
