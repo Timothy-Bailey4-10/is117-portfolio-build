@@ -5,6 +5,7 @@
 import tshirtShot from "../assets/shots/tshirt.jpg";
 import careerShot from "../assets/shots/career.jpg";
 import businessShot from "../assets/shots/business.jpg";
+import portfolioShot from "../assets/shots/portfolio.jpg";
 
 const GH = "https://github.com/Timothy-Bailey4-10";
 
@@ -185,16 +186,17 @@ export const projects = [
     title: "This portfolio",
     tagline: "Vite + React site you're looking at",
     badge: "Course project · Individual",
-    status: "progress",
+    status: "live",
     date: "Dec 2026",
     stack: ["react", "vite", "github actions"],
     skills: ["Build", "Deploy", "Measure"],
-    image: null,
-    imageAlt: "",
+    image: portfolioShot,
+    imageAlt:
+      "This portfolio's home page: the name Timothy Bailey in large light type beside a Profile panel listing discipline, goal, GitHub, LinkedIn and résumé",
     audience: "Engineering leads screening internship candidates for AI teams",
     summary:
       "My course projects, what I did in each and the proof behind them, built from a written plan with checks a classmate can run.",
-    demoUrl: null,
+    demoUrl: "https://timothy-bailey4-10.github.io/is117-portfolio-build/",
     repoUrl: `${GH}/is117-portfolio-build`,
     checksUrl: `${GH}/is117-portfolio-build/blob/main/PLAN.md#user-stories-essential-features-and-checks`,
     checksLabel: "Planned checks (PLAN.md)",

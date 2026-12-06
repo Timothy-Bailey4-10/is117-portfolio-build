@@ -10,7 +10,7 @@ npm run dev      # local preview
 npm run build    # static site in dist/
 ```
 
-**Live site:** after the first deploy: https://timothy-bailey4-10.github.io/is117-portfolio-build/
+**Live site:** https://timothy-bailey4-10.github.io/is117-portfolio-build/
 
 ## Related repositories
 | Project | Repository | Live |

@@ -246,7 +246,7 @@ If I fix the "Live demo vs In progress" rule once, all three cards follow it. Th
 1. Create the GitHub repo, then push this plan. **Done 2026-11-21.**
 2. Scaffold Vite + React. Add `projects.js` with **real** links only (from the destinations table). **Done 2026-12-06.**
 3. Build the case studies (articles), Professional materials, the Profile panel, About and Contact. **Done 2026-12-06 for all 4 projects** (T-shirt, Career research, Group, Portfolio). The career-research site became the 4th card.
-4. Deploy with GitHub Actions (`.github/workflows/deploy.yml` is written). Needs Settings → Pages → Source: **GitHub Actions**, then a push to `main`.
+4. Deploy with GitHub Actions (`.github/workflows/deploy.yml`). **Done 2026-12-06:** live at https://timothy-bailey4-10.github.io/is117-portfolio-build/ (repo renamed from `is117-portfolio-plan` the same day).
 5. Run S1–S5 with a classmate on a phone and with a keyboard. Change **Planned** to **Passed** or **Failed** with the date and the reviewer.
 
 ### Build log
@@ -257,6 +257,8 @@ If I fix the "Live demo vs In progress" rule once, all three cards follow it. Th
 | 2026-12-06 | axe scan (WCAG 2.2 A/AA): home, 4 articles and the 404 view, at 1440px and 390px | Passed, 0 violations (AI run). An automated scan is not full accessibility proof |
 | 2026-12-06 | Phone (390px): tap the first project card | Article opens in 1 tap and focus moves to its heading (AI run). This is a pre-check, not the S1 classmate test |
 | 2026-12-06 | Every link on every page | All 200, except LinkedIn, which blocks automated checks (999). Check it by hand (S4) |
+| 2026-12-06 | Live site after deploy: home, `resume.pdf`, favicon; unknown path | 200s; unknown path returns the 404 page; no console errors (AI run) |
+| 2026-12-06 | Portfolio card screenshot taken from the live site; card switched to *Live* | axe on its article: 0 violations (AI run) |
 
 - **Deferred:** a web résumé page (`/resume/`). v1 links the PDF only, which is copied from `resume/` at build time so there's one source.
 - **Gap to fill:** my teammate Cs's contribution to the group project. The article says it's still being recorded instead of guessing.
