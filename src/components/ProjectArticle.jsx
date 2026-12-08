@@ -113,9 +113,19 @@ export default function ProjectArticle({ project }) {
         {project.sections.map((s) => (
           <section className="prose" key={s.heading}>
             <h2>{s.heading}</h2>
-            {s.body.map((para) => (
+            {(s.body ?? []).map((para) => (
               <p key={para}>{para}</p>
             ))}
+            {s.decisions && (
+              <dl className="decisions">
+                {s.decisions.map((d) => (
+                  <div key={d.label}>
+                    <dt>{d.label}</dt>
+                    <dd>{d.text}</dd>
+                  </div>
+                ))}
+              </dl>
+            )}
           </section>
         ))}
 

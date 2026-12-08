@@ -55,6 +55,51 @@ export const projects = [
         ],
       },
       {
+        heading: "How I decided",
+        decisions: [
+          {
+            label: "Audience",
+            text: "The class gave everyone the same white T-shirt. My first choice was who it's for: college students who volunteer in their own city. I wanted the shirt to stand for belonging, so wearing it shows you're part of a crew that shows up. I picked belonging over other goals because “it induces positive feelings for the interested volunteers due to catching the eye of someone.”",
+          },
+          {
+            label: "Second visitor",
+            text: "To test the same page against a different need, I added a first-timer: a student who has never volunteered and wonders whether the shirt is for them. My guess is that many New Jersey students are in that spot. It's a guess I haven't measured.",
+          },
+          {
+            label: "Name",
+            text: "I chose Jersey Givers out of two options because “it's about giving, a little catchy,” and it says where the brand is from.",
+          },
+          {
+            label: "Archetype",
+            text: "I chose Everyperson over Caregiver because it reaches more college students. My hunch was that Caregiver would appeal to a narrower group. That hunch isn't tested, so I wrote it down as an assumption.",
+          },
+          {
+            label: "Voice",
+            text: "I described the voice in three words of my own: impactful, local, connecting. The AI drafted a two-sentence line. I cut the first sentence and changed “crew” to “cause”, which gave “Pull it on, join the cause.”",
+          },
+          {
+            label: "Look",
+            text: "I compared two heroes with the same words and the same shirt. One was modernist, after a 1918 Kauffer poster. The other was postmodernist, after Martine Bedin's 1981 Super lamp for Memphis. I picked the postmodern one because I liked how it looked, and its ring of different-colored dots reads as many different people with one cause. Then I asked for a bigger name (twice), a shirt that fades in, size buttons and a bigger shirt. I thought about adding a real person to the hero and decided it wasn't needed.",
+          },
+          {
+            label: "Logo",
+            text: "I asked for a New Jersey outline in the same postmodern style, a bar color that goes with it, and the state on the right. After seeing it at small sizes, I kept it.",
+          },
+          {
+            label: "Persuasion",
+            text: "I chose “From Jersey, for Jersey” (unity) because the shirt helps volunteers “stand out on their resume and linkedin” and get noticed by classmates and professors. I kept the free tip card (reciprocity) and renamed it “First shift? Do this.”",
+          },
+          {
+            label: "Who buys it",
+            text: "In the research step I compared two positions: a crew shirt for students who already volunteer, or a first-shift shirt for newcomers. I chose the crew shirt: “People who are most likely to want the shirt are driven students who want to be marketable to colleges … or employers.” Newcomers are less likely to commit, so they stayed the second visitor.",
+          },
+          {
+            label: "Honesty",
+            text: "A partner asked how buying the shirt helps the cause. I could have promised a share of the money, but I turned that down because it “would be a little dishonest. We should only ethically persuade the audience.” The page will say plainly that no donation is claimed. For the same reason I won't name a fabric for a pretend shirt.",
+          },
+        ],
+      },
+      {
         heading: "What I built",
         body: [
           "A postmodern storefront with a tilted logo, bold dots and a headline that says what the shirt is for: “Pull it on, join the cause.”",
@@ -109,6 +154,27 @@ export const projects = [
         heading: "The problem",
         body: [
           "AI job titles are new and fuzzy. Postings for “Forward Deployed Engineer”, “AI Engineer” and “Solutions Engineer” overlap, and most ask for 2+ years of experience.",
+        ],
+      },
+      {
+        heading: "How I decided",
+        decisions: [
+          {
+            label: "Start wide",
+            text: "The first version (Nov 5) surveyed eight new AI jobs side by side: AI Engineer, Forward Deployed Engineer, Agent Engineer, AI Evaluation Engineer, AI Product Manager, AI Trust & Safety, AI Trainer and AI Operations. I wanted to see the whole field before picking one.",
+          },
+          {
+            label: "Pick one",
+            text: "A week later (Nov 12) I chose the Forward Deployed Engineer as my target and rebuilt the site around it. The other roles became a “Similar roles” page, and I added a skills checklist and a page on finding the jobs.",
+          },
+          {
+            label: "Link every number",
+            text: "The sources disagree. Three of them put the median FDE base pay at $173,816, $183,000 and $195,000. Instead of picking one, I show all three, and each figure links to the exact sentence it came from, so a reader can check it in one click.",
+          },
+          {
+            label: "Turn it into a plan",
+            text: "Most postings ask for 2+ years of experience, so I wrote the roadmap around one idea: a student's job is to build proof. Stage 4 is a portfolio and internships, which is why this site exists and why proof sits one click from every project.",
+          },
         ],
       },
       {
@@ -170,6 +236,27 @@ export const projects = [
         ],
       },
       {
+        heading: "How I decided",
+        decisions: [
+          {
+            label: "Competitors",
+            text: "We compared three sites that serve people starting small software businesses: Starter Story, MicroConf and Indie Hackers. I captured the first two. Both lead with big numbers and walls of testimonials, and on the pages we captured I couldn't see how the revenue figures were checked.",
+          },
+          {
+            label: "Labels on every claim",
+            text: "Every claim on the site is tagged Evidence, Analysis, Assumption, Simulated or Planned. Anything not checked yet says [VERIFY] or [TODO]. A reviewer can see at a glance what we know and what we only believe.",
+          },
+          {
+            label: "Two positions",
+            text: "Position A is a free first-step guide for students. Position B is an honest-numbers guide where every success story is labeled verified or self-reported. Our current leaning is to combine them: A as the audience, B as the way we write. The team hasn't made the final call yet.",
+          },
+          {
+            label: "Audience",
+            text: "We proposed students, especially CS students, as the first audience, and new-grad developers second. MicroConf's own page already names employed developers working toward a launch, while we saw no path aimed at students. We can also test with classmates. This is still a proposal until my teammate agrees in an issue.",
+          },
+        ],
+      },
+      {
         heading: "What I built",
         body: [
           "A plain HTML/CSS site with 11 pages: competitors, positions, personas, audience, findings, sources, a review log, team contributions, AI use and change notes. Anything not yet checked is marked [VERIFY] or [TODO] instead of passed off as fact.",
@@ -217,6 +304,35 @@ export const projects = [
       ai: "Claude Code drafted the plan and the code from my decisions. Its role is listed in PLAN.md.",
     },
     sections: [
+      {
+        heading: "How I decided",
+        decisions: [
+          {
+            label: "Reader",
+            text: "I wrote for one simulated reader: Dana, an engineering lead screening internship candidates for an AI team. Dana skims on a phone between meetings and worries about one thing: “Is this just a group project where they watched?” That's why every article opens with “My contribution” and proof links.",
+          },
+          {
+            label: "Layout",
+            text: "I compared two layouts with the same content. A puts projects first. B starts with a map of the five FDE skills from my career research. B told a stronger story, but it added a step before a project, and a skill tile could look like a credential I don't have. I built A and kept B's idea as skill tags on each project.",
+          },
+          {
+            label: "Archetype",
+            text: "Sage + Creator. The Sage keeps the writing plain and specific, like my career site. The Creator shows the making: process, decisions and what I'd try next. The promise: a student who builds things for real users and shows his proof.",
+          },
+          {
+            label: "Look",
+            text: "Dark only, with Fira Sans and Fira Mono. The accent is the same teal as my career site so the two sites look related. The career site's violet only reaches 3.6:1 contrast on this background, so it's only used as a thin decorative line, never for text.",
+          },
+          {
+            label: "Contact",
+            text: "No email or phone number on the site or the public résumé. Visitors contact me through a GitHub issue or LinkedIn. The trade-off is that a visitor needs a GitHub account and the issue is public, so LinkedIn stays as a second route.",
+          },
+          {
+            label: "Tools",
+            text: "I chose Vite + React to practice the React idea from the course. Next.js was more than four or five pages need. VitePress, which my career site uses, would have been faster but gave less practice with components.",
+          },
+        ],
+      },
       {
         heading: "The idea",
         body: [
