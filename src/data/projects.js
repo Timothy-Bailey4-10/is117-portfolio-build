@@ -184,6 +184,7 @@ export const projects = [
   {
     slug: "portfolio",
     title: "This portfolio",
+    self: true, // title isn't linked: the demo is this site
     tagline: "Vite + React site you're looking at",
     badge: "Course project · Individual",
     status: "live",

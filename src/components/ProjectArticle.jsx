@@ -1,5 +1,6 @@
 import { projects } from "../data/projects.js";
 import ProjectVisual from "./ProjectVisual.jsx";
+import ProjectTitle from "./ProjectTitle.jsx";
 
 function Evidence({ project }) {
   return (
@@ -47,7 +48,7 @@ export default function ProjectArticle({ project }) {
             {project.badge} · {project.date}
           </p>
           <h1 id="page-title" tabIndex={-1}>
-            {project.title}
+            <ProjectTitle project={project} />
           </h1>
           <p className="lead">{project.tagline}</p>
           <ul className="skill-tags" aria-label="Skills shown">

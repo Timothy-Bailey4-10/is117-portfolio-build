@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { projects } from "../data/projects.js";
 import ProjectVisual from "./ProjectVisual.jsx";
+import ProjectTitle from "./ProjectTitle.jsx";
 
 const href = (p) => `#/projects/${p.slug}`;
 
@@ -22,7 +23,8 @@ function Stack({ project }) {
 }
 
 // Desktop: index list + one large detail card. Phones: stacked cards.
-// Every card is one link to the project's article (S1: ≤ 2 taps).
+// The whole card opens the project's article (S1: ≤ 2 taps): "Read the article"
+// is stretched over the card, and the title sits above it as the demo link.
 export default function Projects() {
   const [activeSlug, setActiveSlug] = useState(projects[0].slug);
   const active = projects.find((p) => p.slug === activeSlug);
@@ -61,9 +63,11 @@ export default function Projects() {
             </ul>
           </nav>
 
-          <a className="panel project-detail card-link" href={href(active)} key={active.slug}>
+          <div className="panel project-detail card-link card-stretch" key={active.slug}>
             <div className="detail-head">
-              <h3>{active.title}</h3>
+              <h3>
+                <ProjectTitle project={active} />
+              </h3>
               <span className="badge">{active.badge}</span>
             </div>
             <div className="detail-body">
@@ -77,35 +81,39 @@ export default function Projects() {
                 <Stack project={active} />
                 <div className="detail-foot">
                   <StatusBadge project={active} />
-                  <span className="read-more">
-                    Read the article <span aria-hidden="true">→</span>
-                  </span>
+                  <a className="read-more" href={href(active)}>
+                    Read the article<span className="sr-only">: {active.title}</span>{" "}
+                    <span aria-hidden="true">→</span>
+                  </a>
                 </div>
               </div>
             </div>
-          </a>
+          </div>
         </div>
 
         {/* Phone layout */}
         <ul className="project-cards">
           {projects.map((p) => (
             <li key={p.slug}>
-              <a className="panel project-card card-link" href={href(p)}>
+              <div className="panel project-card card-link card-stretch">
                 <ProjectVisual project={p} />
                 <div className="card-text">
                   <div className="detail-head">
-                    <h3>{p.title}</h3>
+                    <h3>
+                      <ProjectTitle project={p} />
+                    </h3>
                     <StatusBadge project={p} />
                   </div>
                   <p className="badge-line mono">{p.badge}</p>
                   <p>
                     <span className="stack-label">For</span> {p.audience}
                   </p>
-                  <span className="read-more">
-                    Read the article <span aria-hidden="true">→</span>
-                  </span>
+                  <a className="read-more" href={href(p)}>
+                    Read the article<span className="sr-only">: {p.title}</span>{" "}
+                    <span aria-hidden="true">→</span>
+                  </a>
                 </div>
-              </a>
+              </div>
             </li>
           ))}
         </ul>
